@@ -8,7 +8,7 @@ I am an engineering student focused on building efficient, robust, and secure di
 
 * **Cybersecurity Training:** Actively studying proactive defense mechanisms, system vulnerabilities, and secure coding principles to build resilient architectures.
 * **Hospital Appointment System:** Architecting a full-stack system with a focus on complex database logic, secure scheduling algorithms, and reliable doctor-patient interaction workflows.
-* **BackupGuard:** Developing a zero-trust disaster recovery system featuring logical air-gapping, NTFS ACL restrictions, and MFA to prevent ransomware attacks.
+* **BackupGuard:** Working as a development team member on a zero-trust disaster recovery system featuring logical air-gapping, NTFS ACL restrictions, and MFA to prevent ransomware attacks.
 * **Academic Research:** Analyzing Layer 2 network vulnerabilities, including Man-in-the-Middle (MitM) attacks, ARP poisoning, and DNS spoofing using Kali Linux.
 
 ### 🛠️ Tech Stack & Skills
@@ -22,7 +22,8 @@ I am an engineering student focused on building efficient, robust, and secure di
 
 ### 📫 Let's Connect
 
-* **LinkedIn:** [www.linkedin.com/in/farzin-aslanabadi-a4469a413](https://www.linkedin.com/in/farzin-aslanabadi-a4469a413)
+* **LinkedIn:** [www.linkedin.com/in/farzin-aslanabadi/](https://www.linkedin.com/in/farzin-aslanabadi/)
+* **Medium:** [medium.com/@farzinaslanabadi65](https://medium.com/@farzinaslanabadi65)
 
 ---
 *"Security is not an afterthought; it is a foundational layer of architecture."*
